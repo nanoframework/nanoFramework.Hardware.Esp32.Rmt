@@ -4,9 +4,9 @@
     ".NETnanoFramework,Version=v1.0": {
       "nanoFramework.Benchmark": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.24, 2.0.0-preview.24]",
-        "resolved": "2.0.0-preview.24",
-        "contentHash": "4NJAQ/oYDssq7gxH4tQgQNw6LevkcDXsVmxChk1FjKWS0w49sQWJ7f+M9dOvY91+R0T4Lgzl9aHmmjWkCDZxCw=="
+        "requested": "[2.0.0-preview.25, 2.0.0-preview.25]",
+        "resolved": "2.0.0-preview.25",
+        "contentHash": "q+EldbLvFmZT5kypfNoOgty4IUUgYNe8wXQhlwFbrHLYUYN/OO6vUkHOkkhGHjyWi7gLkE1qVh+sXQaLcbBcnA=="
       },
       "nanoFramework.CoreLibrary": {
         "type": "Direct",
@@ -16,15 +16,15 @@
       },
       "nanoFramework.Logging": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.57, 2.0.0-preview.57]",
-        "resolved": "2.0.0-preview.57",
-        "contentHash": "TvI2weUY6niRkbRtO1JisC/6RIqnBNR0LoowG8ywVOKtq7LapLMQ5xDiBq5FQ+nIhRoBUNwBtQvwl6sn1EtLxg=="
+        "requested": "[2.0.0-preview.59, 2.0.0-preview.59]",
+        "resolved": "2.0.0-preview.59",
+        "contentHash": "sNt8bjnRfopkyGMaccCZPytOQzj7H9C4bnMep3EqA3dUONU+CwOJVHx2cX7oV8oh0pmvZiijmcWma0sYWm2nkQ=="
       },
       "nanoFramework.Runtime.Native": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.34, 2.0.0-preview.34]",
-        "resolved": "2.0.0-preview.34",
-        "contentHash": "CJOWHcf+yD8yuYPEU9cFvvyZItlYAd4nhYjWWhy9RLJzb5cQxN1ln7BgnL8LEd6OuIkt0B48PgKLbd5EH88vkQ=="
+        "requested": "[2.0.0-preview.36, 2.0.0-preview.36]",
+        "resolved": "2.0.0-preview.36",
+        "contentHash": "/THAGhXafNFMO3oU2rAAp6UhXySw4jE+nRy77iDn0tnkGK31c7/tu47YaCNI9yfwlTZPKW2PNfs9AQtgrGAp+A=="
       },
       "nanoFramework.System.Collections": {
         "type": "Direct",
